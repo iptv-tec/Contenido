@@ -43,9 +43,18 @@
         "logo": "https://i.imgur.com/TRhRPOA.jpeg",
         "categoria": "PRUEBAS"
       }
+    ],
+    "Peliculas": [
+      {
+        "nombre": "SpiderMan",
+        "url": "https://mx2k-limit.peliculaplay.com/d0bab4c8b65c71f193403109c4940102/53057b62990a4adabc49613d708f3941-microframe-ld.m3u8?auth_key=1796061862-b064c55593af4d7ba8ca4c2d08204a19-0-51daf76bb215f6328b0782581f2f92e3&exp=1796148262",
+        "logo": "https://i.imgur.com/TRhRPOA.jpeg",
+        "categoria": "Peliculas"
+      }
     ]
   },
   "orden": [
-    "PRUEBAS"
+    "PRUEBAS",
+    "Peliculas"
   ]
 }
