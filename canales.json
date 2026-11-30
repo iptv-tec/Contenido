@@ -12,6 +12,12 @@
         "url": "https://cloudpro.servidoresdestream.com:8081/8010/tracks-v1a1/mono.m3u8",
         "logo": "https://share.google/TSvXnfa9EKjAEUTSV",
         "categoria": "PRUEBAS"
+      },
+      {
+        "nombre": "Prueba",
+        "url": "https://cloudpro.servidoresdestream.com:8081/8046/tracks-v1a1/mono.m3u8",
+        "logo": "https://i.imgur.com/TRhRPOA.jpeg",
+        "categoria": "PRUEBAS"
       }
     ]
   },
