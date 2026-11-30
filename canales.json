@@ -6,6 +6,12 @@
         "url": "http://go.iptvhn.net:25461/live/7619/7619/836.m3u8",
         "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnuI7kBN6exbZ3nu9BA0az2Z8v-WuvrUmxppm6tIR-hw&s=10",
         "categoria": "PRUEBAS"
+      },
+      {
+        "nombre": "Eco Xtremo",
+        "url": "https://cloudpro.servidoresdestream.com:8081/8010/tracks-v1a1/mono.m3u8",
+        "logo": "https://share.google/TSvXnfa9EKjAEUTSV",
+        "categoria": "PRUEBAS"
       }
     ]
   },
