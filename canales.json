@@ -24,6 +24,12 @@
         "url": "http://23.153.217.158:8080/live/BTzB2wu5tG/MR8qLNeb5WW/248464.m3u8",
         "logo": "https://share.google/E9VWLfR11KSn6KHwN",
         "categoria": "prueba"
+      },
+      {
+        "nombre": "Espn prueba 01",
+        "url": "http://23.153.217.158:8080/live/BTzB2wu5tG/MR8qLNeb5WW/248464.m3u8",
+        "logo": "https://i.imgur.com/TRhRPOA.jpeg",
+        "categoria": "prueba"
       }
     ]
   },
