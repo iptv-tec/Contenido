@@ -24,6 +24,12 @@
         "url": "https://cloudpro.servidoresdestream.com:8081/8140/tracks-v1a1/mono.m3u8",
         "logo": "https://i.imgur.com/TRhRPOA.jpeg",
         "categoria": "PRUEBAS"
+      },
+      {
+        "nombre": "Caso C",
+        "url": "https://d4whmvwm0rdvi.cloudfront.net/10001/99991749/hls/master.m3u8?ads.xumo_channelId=99991749",
+        "logo": "https://i.imgur.com/TRhRPOA.jpeg",
+        "categoria": "PRUEBAS"
       }
     ]
   },
