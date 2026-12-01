@@ -71,11 +71,20 @@
         "logo": "https://i.imgur.com/TRhRPOA.jpeg",
         "categoria": "Canales Mexico"
       }
+    ],
+    "Cine": [
+      {
+        "nombre": "AMC",
+        "url": "https://amc-amcespanol-1-us.plex.wurl.tv/4300.m3u8",
+        "logo": "https://i.imgur.com/TRhRPOA.jpeg",
+        "categoria": "Cine"
+      }
     ]
   },
   "orden": [
     "PRUEBAS",
     "Peliculas",
-    "Canales Mexico"
+    "Canales Mexico",
+    "Cine"
   ]
 }
