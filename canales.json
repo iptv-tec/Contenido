@@ -79,12 +79,21 @@
         "logo": "https://i.imgur.com/TRhRPOA.jpeg",
         "categoria": "Cine"
       }
+    ],
+    "Deportes": [
+      {
+        "nombre": "TyC Sports",
+        "url": "https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8",
+        "logo": "https://i.imgur.com/TRhRPOA.jpeg",
+        "categoria": "Deportes"
+      }
     ]
   },
   "orden": [
     "PRUEBAS",
     "Peliculas",
     "Canales Mexico",
-    "Cine"
+    "Cine",
+    "Deportes"
   ]
 }
