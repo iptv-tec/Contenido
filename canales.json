@@ -38,12 +38,6 @@
         "categoria": "PRUEBAS"
       },
       {
-        "nombre": "Azteca uno",
-        "url": "https://mdstrm.com/live-stream-playlist/69f3bde44a6aa2a6ccaf1b38.m3u8?uid=EvQLQIZeWCtJ4eu8PHX2GAHm3JMAD1Ec&sid=IiibPljxBfLZyFa3pc4hcH4wLLcmasZK&pid=MkchyrRXrAavi0ZLXBjnp8ev5Ttmr3bg&pid_dvr=vCEmJEqgIt0gCNrIC9X9eHOPGelN1Qv0&an=tv-azteca-en-vivo-app-web&at=web-app&av=v7.1.20&ref=https%3A%2F%2Fwww.tvazteca.com%2F&res=344x193&without_cookies=false&listenerid=&dnt=true&access_token=ziyYU9hsGdi2a68JifFCpmNPNk0MRogWoR1c0ktETNbvS9bAOwuvVKxYJktxssNdrqZfttJwofm&CMCD=cid%3D%2269f3bde44a6aa2a6ccaf1b38%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22MkchyrRXrAavi0ZLXBjnp8ev5Ttmr3bg%22%2Csu",
-        "logo": "https://i.imgur.com/TRhRPOA.jpeg",
-        "categoria": "PRUEBAS"
-      },
-      {
         "nombre": "LATINA",
         "url": "https://jireh-4-hls-video-us-isp.dps.live/hls-video/plus226/latina2/latina2.smil/latina2/livestream0/chunks.m3u8?ndvc=1&dpssid=r1us4062912822600f711bf5039042e1365ef06a5fd2f&sid=78c6f8e7449c0b4db6a3a55e",
         "logo": "https://i.imgur.com/TRhRPOA.jpeg",
@@ -59,12 +53,6 @@
       }
     ],
     "Canales Mexico": [
-      {
-        "nombre": "Azteca 7",
-        "url": "https://us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-gdai/67da2962c4eed1a805b30e61/linear/hls/pa/event/5HKtAWzrTVGjPNdt1HNd_Q/stream/5febaf6f-1e47-45c1-9572-c7b4507d8e3b:CHS/variant/f92e7aa6e828f6b73159b3ce9b7c48a1/bandwidth/915200.m3u8?aid=5fea09a071a9945deebf5f7c&uid=EvQLQIZeWCtJ4eu8PHX2GAHm3JMAD1Ec&sid=IiibPljxBfLZyFa3pc4hcH4wLLcmasZK&pid=24S7yQ6xJNziGUiqczW38MJ21N7xLMTN&pid_dvr=sHGvEuwBFQfxGpMNfrS41QKpgk7R3nmm&ref=https%3A%2F%2Fwww.tvazteca.com%2F&without_cookies=false&listenerid=&dnt=true&access_token=411ptYKUBWIoqfQhvJaykWqzt0TVSx0vqu4tJPWEIpncD2oggRksQjC2RoaabaqvqU6pa095OGf&adInsertionGoogleStreamId=5febaf6f-1e47-45c1-9572-c7b4507d8e3b%3ACHS&CMCD=cid%3D%2267da2962c4eed1a805b30e61%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%2224S7yQ6xJNziGUiqczW38MJ21N7xLMTN%22%2Csu&es=us-b4-p-e-zs14.cdn.mdstrm.com&ote=1796184559537&ot=SgsorFURekxqjb_OivNfdA&proto=https&pz=us",
-        "logo": "https://i.imgur.com/TRhRPOA.jpeg",
-        "categoria": "Canales Mexico"
-      },
       {
         "nombre": "Canal 6 MTY",
         "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=11016",
