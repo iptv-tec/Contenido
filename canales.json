@@ -84,6 +84,12 @@
         "url": "https://cablered.iptvperu.tv:1936/cablered/goldenedge_new/playlist.m3u8",
         "logo": "https://i.imgur.com/TRhRPOA.jpeg",
         "categoria": "Cine"
+      },
+      {
+        "nombre": "A&E",
+        "url": "http://142.249.164.204:8080/live/carmelo045678/f3QJHQqnXMUY/414454.ts?token=ThUKWEAMEQgXVF0ABAFSUgcBDAQFVlQGUVBUXQMDUFYDUVNbCwEHA1BGFERDTREDVwlnWVRBDAUGUAJQVhxAFEZSEGZaABEIF1AOVQQBVEQaRkxZXQYUCwZTD1NWAVFSBQVOG0MNVxAPRgtVAQxXVQZGFBJVG0JURQpXCT1UBxdcVAcbCQpGXllIGgleZgcDWwVWVBJZFAAVSBQMEUBAWxdiDFBdAUcSZkp5SBBdBkZ1Sm4eEk8UU14QRAQWVUBbFwZWCAtGHxBWC00IREsaRAxGdWgSTxRUTxBTCxFZDQ8XDUBNQEYfEFwXZxRVShcUUwVVVUJBDBMHRhpHD1EaPlZYDFdWB0dbWgpLRAobUEQaRlVfXgpCXkU7RgwGElhDBgRTDABSARBI",
+        "logo": "https://i.imgur.com/TRhRPOA.jpeg",
+        "categoria": "Cine"
       }
     ],
     "Deportes": [
