@@ -98,6 +98,12 @@
         "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=11767",
         "logo": "https://i.imgur.com/TRhRPOA.jpeg",
         "categoria": "Deportes"
+      },
+      {
+        "nombre": "AYM Sport 5",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=11821",
+        "logo": "https://i.imgur.com/TRhRPOA.jpeg",
+        "categoria": "Deportes"
       }
     ]
   },
