@@ -32,12 +32,6 @@
         "categoria": "PRUEBAS"
       },
       {
-        "nombre": "Imagen TV",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=11854",
-        "logo": "https://i.imgur.com/TRhRPOA.jpeg",
-        "categoria": "PRUEBAS"
-      },
-      {
         "nombre": "TELEMUNDO ESDLC",
         "url": "https://d4whmvwm0rdvi.cloudfront.net/10001/99991749/hls/master.m3u8?ads.xumo_channelId=99991748",
         "logo": "https://i.imgur.com/TRhRPOA.jpeg",
@@ -74,6 +68,12 @@
       {
         "nombre": "Canal 6 MTY",
         "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=11016",
+        "logo": "https://i.imgur.com/TRhRPOA.jpeg",
+        "categoria": "Canales Mexico"
+      },
+      {
+        "nombre": "Imagen TV",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=11854",
         "logo": "https://i.imgur.com/TRhRPOA.jpeg",
         "categoria": "Canales Mexico"
       }
