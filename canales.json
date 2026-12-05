@@ -134,6 +134,12 @@
         "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=11821",
         "logo": "https://i.imgur.com/TRhRPOA.jpeg",
         "categoria": "Deportes"
+      },
+      {
+        "nombre": "ESPN",
+        "url": "http://tv.supercabletv.com:25461/live/55874103/55874103/33.m3u8",
+        "logo": "https://i.imgur.com/TRhRPOA.jpeg",
+        "categoria": "Deportes"
       }
     ]
   },
